@@ -10,7 +10,7 @@ Start at the top and work your way down, or jump straight to whatever
 you need — every chapter stands on its own once you know what a `ref`
 is.
 
-1. [Introduction](Introduction.md) — what this is, why it exists
+1. [Introduction](Introduction) — what this is, why it exists
 2. [Installation](01-installation.md)
 3. [`ref()` and `effect()`](02-ref-and-effect.md) — the two building
    blocks everything else is made of
