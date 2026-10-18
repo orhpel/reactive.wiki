@@ -1,5 +1,3 @@
-# reactive.lua
-
 A small, dependency-free reactivity system for Lua 5.4 — refs,
 computed values, reactive tables, watchers, the works. If you've ever
 used Vue 3 and thought "I wish I had this in Lua," well, here you go.
